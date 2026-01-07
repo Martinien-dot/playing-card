@@ -1,0 +1,17 @@
+h1 {
+    color: red;
+    background-color: blue
+    }
+
+#card-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.center {
+    text-align: center;
+    margin: 40px;
+}
